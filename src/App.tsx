@@ -3,6 +3,7 @@ import reactLogo from "./assets/react.svg";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from '@tauri-apps/api/event';
 import "./App.css";
+import { FileUpload } from './components/FileUpload';
 
 function App() {
   const [greetMsg, setGreetMsg] = useState("");
@@ -100,7 +101,10 @@ function App() {
 
   return (
     <main className="container">
-      <h1>Welcome to Tauri + React</h1>
+      <h1>3D Printer On Wheels UI</h1>
+
+      {/* Add FileUpload component */}
+      <FileUpload />
 
       {/* Serial Port Selection */}
       <div className="row">

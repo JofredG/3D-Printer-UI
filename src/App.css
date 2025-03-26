@@ -183,3 +183,20 @@ button:disabled {
   white-space: pre-wrap;
   word-break: break-all;
 }
+
+.file-upload-container {
+  margin: 20px;
+  padding: 20px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.file-input {
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.file-input:hover {
+  cursor: pointer;
+}
