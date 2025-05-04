@@ -2,7 +2,7 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 mod serial_operations;
-mod data_operations;
+mod gcode_operations;
 use serial_operations::SerialConnection;
 
 fn main() {
@@ -15,6 +15,8 @@ fn main() {
             serial_operations::write_serial,
             serial_operations::read_serial,
             data_operations::rt_parsed_stream,
+            gcode_operations::process_gcode_file,
+            gcode_operations::get_gcode_line_count,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
