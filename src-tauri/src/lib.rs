@@ -1,6 +1,5 @@
 // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
 mod serial_operations;
-mod data_operations;
 
 #[tauri::command]
 fn greet(name: &str) -> String {
@@ -17,7 +16,6 @@ pub fn run() {
             serial_operations::open_serial,
             serial_operations::close_serial,
             serial_operations::write_serial,
-            data_operations::rt_parsed_stream
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

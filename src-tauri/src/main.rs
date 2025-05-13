@@ -14,7 +14,6 @@ fn main() {
             serial_operations::close_serial,
             serial_operations::write_serial,
             serial_operations::read_serial,
-            data_operations::rt_parsed_stream,
             gcode_operations::process_gcode_file,
             gcode_operations::get_gcode_line_count,
         ])
