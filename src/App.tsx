@@ -1,14 +1,11 @@
 import { useState, useEffect } from "react";
-import reactLogo from "./assets/react.svg";
 import { invoke } from "@tauri-apps/api/core";
 import "./App.css";
 import { FileUpload } from './components/FileUpload';
 import { GCodeUpload } from './components/GCodeUpload';
-//import { SerialMonitor } from './components/SerialMonitor';
+import { SerialMonitor } from './components/SerialMonitor';
 
 function App() {
-  const [greetMsg, setGreetMsg] = useState("");
-  const [name, setName] = useState("");
   const [availablePorts, setAvailablePorts] = useState<string[]>([]);
   const [selectedPort, setSelectedPort] = useState<string>("");
   const [isConnected, setIsConnected] = useState<boolean>(false);
