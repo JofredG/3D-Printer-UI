@@ -72,7 +72,7 @@ export function SerialMonitor({ isConnected }: SerialMonitorProps) {
       {/* Serial Monitor Window */}
       <div className="serial-monitor">
         <div className="monitor-header">
-          <h3>Serial Monitor</h3>
+          <h3 style={{ color: 'black' }}>Serial Monitor</h3>
           <button 
             onClick={() => setSerialOutput([])}
             disabled={!isConnected}

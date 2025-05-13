@@ -14,8 +14,10 @@ fn main() {
             serial_operations::close_serial,
             serial_operations::write_serial,
             serial_operations::read_serial,
+            serial_operations::rt_parsed_stream,
             gcode_operations::process_gcode_file,
             gcode_operations::get_gcode_line_count,
+            gcode_operations::convert_stl_to_gcode
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
