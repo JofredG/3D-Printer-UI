@@ -49,7 +49,7 @@ export function SerialMonitor({ isConnected }: SerialMonitorProps) {
 
   return (
     <>
-      {/* Add Serial Communication UI */}
+      {/* Add Serial Communication UI
       <div className="row">
         <input
           type="text"
@@ -67,7 +67,7 @@ export function SerialMonitor({ isConnected }: SerialMonitorProps) {
         >
           Send
         </button>
-      </div>
+      </div> */}
 
       {/* Serial Monitor Window */}
       <div className="serial-monitor">
