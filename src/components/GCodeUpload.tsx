@@ -83,8 +83,8 @@ export function GCodeUpload({ isConnected }: GCodeUploadProps) {
               />
             </div>
             <div className="gcode-status">
-              <span>Progress: {currentLine} / {totalLines} lines</span>
-              <span>{((currentLine / totalLines) * 100).toFixed(1)}%</span>
+              <div><span>Progress: {currentLine} / {totalLines} lines</span></div>
+              <div><span>{((currentLine / totalLines) * 100).toFixed(1)}%</span></div>
             </div>
           </div>
           <button
