@@ -94,11 +94,6 @@ function App() {
     getAvailablePorts();
   }, []);
 
-  async function greet() {
-    // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
-    setGreetMsg(await invoke("greet", { name }));
-  }
-
   return (
     <main className="container">
       <h1>3D Printer On Wheels UI</h1>
